@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GlobeTrotters Travel Agency</title>
+<style>
+  /* Reset */
+  * { margin:0; padding:0; box-sizing:border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+  body { background:#f9f9f9; color:#333; scroll-behavior:smooth; }
+
+  /* Colors */
+  :root {
+    --primary:#0077b6;
+    --secondary:#00b4d8;
+    --accent:#ff6f61;
+    --light:#f5f5f5;
+    --dark:#023e8a;
+  }
+
+  /* Header */
+  header { background:var(--primary); color:white; padding:30px 20px; position:sticky; top:0; z-index:1000; }
+  header h1 { font-size:2.5em; margin-bottom:10px; }
+  nav { text-align:center; }
+  nav a { color:white; text-decoration:none; margin:0 15px; font-weight:bold; }
+  nav a:hover { text-decoration: underline; }
+
+  /* Hero */
+  #hero { 
+    height:90vh; 
+    background:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat; 
+    display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; color:white; padding:0 20px;
+  }
+  #hero h2 { font-size:3em; text-shadow:2px 2px 6px rgba(0,0,0,0.6); margin-bottom:20px; }
+  #hero p { font-size:1.2em; max-width:700px; text-shadow:1px 1px 3px rgba(0,0,0,0.6); }
+  .btn { display:inline-block; padding:12px 25px; background:var(--accent); color:white; border-radius:5px; text-decoration:none; margin-top:20px; transition:0.3s; }
+  .btn:hover { background:#e0554f; }
+
+  /* Sections */
+  section { padding:80px 20px; max-width:1200px; margin:0 auto; }
+  section h2 { text-align:center; margin-bottom:40px; color:var(--primary); font-size:2em; }
+
+  /* Features */
+  .features { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+  .feature { background:white; padding:30px; border-radius:10px; width:250px; text-align:center; box-shadow:0 3px 8px rgba(0,0,0,0.1); transition: transform 0.3s; }
+  .feature:hover { transform:translateY(-5px); }
+  .feature h3 { margin-bottom:10px; }
+
+  /* Gallery */
+  .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+  .gallery img { width:100%; height:200px; object-fit:cover; border-radius:10px; transition: transform 0.3s; }
+  .gallery img:hover { transform:scale(1.05); }
+
+  /* Testimonials */
+  .testimonials { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+  .testimonial { background:white; padding:25px; border-radius:10px; width:300px; text-align:center; box-shadow:0 3px 8px rgba(0,0,0,0.1); font-style:italic; }
+  .testimonial h4 { margin-top:10px; font-weight:bold; color:var(--primary); }
+
+  /* Packages */
+  .packages { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+  .package { background:white; padding:30px; border-radius:10px; width:250px; text-align:center; box-shadow:0 3px 8px rgba(0,0,0,0.1); transition: transform 0.3s; }
+  .package:hover { transform:translateY(-5px); }
+  .package h3 { margin-bottom:10px; }
+  .package .price { font-size:1.5em; font-weight:bold; color:var(--accent); margin-bottom:10px; }
+
+  /* Contact Form */
+  form { display:flex; flex-direction:column; max-width:600px; margin:0 auto; }
+  input, textarea { padding:12px; margin-bottom:15px; border-radius:5px; border:1px solid #ccc; }
+  textarea { resize:vertical; }
+  input[type="submit"] { background:var(--primary); color:white; border:none; cursor:pointer; transition:0.3s; padding:12px; font-weight:bold; }
+  input[type="submit"]:hover { background:var(--dark); }
+
+  /* Footer */
+  footer { background:var(--dark); color:white; text-align:center; padding:20px; }
+
+  /* Responsive */
+  @media(max-width:768px) {
+    .features, .testimonials, .packages { flex-direction: column; align-items:center; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+<center>  <h1>GlobeTrotters Travel Agency</h1></center>
+  <nav>
+    <a href="#hero">Home</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Destinations</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#packages">Packages</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="hero">
+  <h2>Explore the World with Us</h2>
+  <p>Discover amazing destinations, unique experiences, and make memories that last a lifetime.</p>
+  <a class="btn" href="#contact">Book a Trip</a>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="features">
+    <div class="feature">
+      <h3>Customized Tours</h3>
+      <p>Personalized travel plans to match your preferences.</p>
+    </div>
+    <div class="feature">
+      <h3>Flight Booking</h3>
+      <p>Book flights to your favorite destinations at the best rates.</p>
+    </div>
+    <div class="feature">
+      <h3>Hotel Reservations</h3>
+      <p>Comfortable and affordable accommodations worldwide.</p>
+    </div>
+    <div class="feature">
+      <h3>Travel Insurance</h3>
+      <p>Comprehensive travel insurance for peace of mind.</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Popular Destinations</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Beach">
+    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="Mountains">
+    <img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98?auto=format&fit=crop&w=800&q=80" alt="Cityscape">
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Sunset">
+  </div>
+</section>
+
+<section id="testimonials">
+  <h2>What Our Clients Say</h2>
+  <div class="testimonials">
+    <div class="testimonial">
+      "GlobeTrotters made our honeymoon unforgettable!"
+      <h4>- Sarah & John</h4>
+    </div>
+    <div class="testimonial">
+      "Excellent service and amazing destinations."
+      <h4>- Michael B.</h4>
+    </div>
+    <div class="testimonial">
+      "Highly recommend for anyone wanting a smooth travel experience."
+      <h4>- Priya K.</h4>
+    </div>
+  </div>
+</section>
+
+<section id="packages">
+  <h2>Travel Packages</h2>
+  <div class="packages">
+    <div class="package">
+      <h3>Weekend Getaway</h3>
+      <p>2 nights, 3 days</p>
+      <p class="price">$299</p>
+    </div>
+    <div class="package">
+      <h3>Adventure Trip</h3>
+      <p>5 nights, 6 days</p>
+      <p class="price">$699</p>
+    </div>
+    <div class="package">
+      <h3>Luxury Vacation</h3>
+      <p>7 nights, 8 days</p>
+      <p class="price">$1299</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea rows="5" placeholder="Your Message" required></textarea>
+    <input type="submit" value="Send Message">
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2025 GlobeTrotters Travel Agency | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
